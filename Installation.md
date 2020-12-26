@@ -1,5 +1,3 @@
-# Installation
-
 ## Using pip:
 Package is available on [PyPi](https://pypi.org/project/memory-profiler/)
 
