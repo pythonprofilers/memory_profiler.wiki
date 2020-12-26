@@ -1,0 +1,7 @@
+* [Home](https://github.com/pythonprofilers/memory_profiler/wiki)
+* [Installation](https://github.com/pythonprofilers/memory_profiler/installation)
+* [Usage](https://github.com/pythonprofilers/memory_profiler/usage)
+* [API](https://github.com/pythonprofilers/memory_profiler/api)
+* [IPython integration](https://github.com/pythonprofilers/memory_profiler/wiki/IPython-integration)
+* [Reporting](https://github.com/pythonprofilers/memory_profiler/reporting)
+* [FAQ](https://github.com/pythonprofilers/memory_profiler/faq)
